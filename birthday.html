@@ -1,0 +1,904 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>სოფი 20 წლის ხდება! 🎀</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Noto+Sans+Georgian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #f6a9cf;
+  --pink-dark: #d95d9c;
+  --purple: #b99be9;
+  --purple-dark: #8059b7;
+  --yellow: #ffe58b;
+  --cream: #fff9ef;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+  font-family: 'Nunito', 'Noto Sans Georgian', sans-serif;
+  background:
+    radial-gradient(circle at 10% 15%, #ffe0ef 0, transparent 25%),
+    radial-gradient(circle at 90% 35%, #e5d8ff 0, transparent 28%),
+    radial-gradient(circle at 15% 80%, #fff0b8 0, transparent 25%),
+    #fff9ef;
+  color: #634b70;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 15% 20%, #ffffffa8 0 5%, transparent 18%),
+    radial-gradient(circle at 85% 25%, #fff8b8 0 3%, transparent 17%),
+    radial-gradient(circle at 80% 85%, #f7b9dc 0 5%, transparent 20%),
+    radial-gradient(circle at 15% 85%, #cbb4f4 0 4%, transparent 20%),
+    linear-gradient(135deg, #ffd8eb, #d9c8ff 50%, #fff0b8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 70px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  text-align: center;
+  max-width: 650px;
+  position: relative;
+  z-index: 3;
+}
+
+.eyebrow {
+  display: inline-block;
+  background: white;
+  padding: 10px 23px;
+  border-radius: 40px;
+  color: #b65e9a;
+  font-weight: 800;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px #bd579822;
+}
+
+.hero h1 {
+  font-size: clamp(38px,9vw,75px);
+  font-weight: 900;
+  color: #bd5798;
+  line-height: 1.3;
+  text-shadow: 3px 4px 0 white;
+}
+
+.hero h2 {
+  font-size: clamp(30px,7vw,55px);
+  color: #8561b7;
+  margin: 8px 0 18px;
+}
+
+.hero p {
+  line-height: 2;
+}
+
+.main-photo {
+  width: 290px;
+  height: 340px;
+  max-width: 80vw;
+  object-fit: cover;
+  border: 10px solid white;
+  border-radius: 24px;
+  box-shadow: 0 18px 45px #9b6eaa55;
+  transform: rotate(-4deg);
+  margin: 35px auto;
+  display: block;
+}
+
+.scroll-button {
+  display: inline-block;
+  background: linear-gradient(135deg,#bd5798,#9869c9);
+  color: white;
+  text-decoration: none;
+  padding: 15px 32px;
+  border-radius: 40px;
+  font-weight: 800;
+  margin-top: 25px;
+  box-shadow: 0 8px 20px #a66aa544;
+  transition: .3s;
+}
+
+.scroll-button:hover {
+  transform: translateY(-4px) scale(1.04);
+}
+
+/* FLOATING DECORATIONS */
+
+.float {
+  position: absolute;
+  font-size: 32px;
+  animation: float 4s ease-in-out infinite;
+  opacity: .8;
+  z-index: 1;
+}
+
+.f1 { top: 12%; left: 8%; }
+.f2 { top: 28%; right: 9%; animation-delay: 1s; }
+.f3 { bottom: 15%; left: 10%; animation-delay: 2s; }
+.f4 { bottom: 12%; right: 10%; animation-delay: .5s; }
+
+@keyframes float {
+  0%,100% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(-20px) rotate(12deg); }
+}
+
+/* PHOTO STICKERS */
+
+.sticker {
+  position: fixed;
+  z-index: 2;
+  width: 145px;
+  height: auto;
+  object-fit: contain;
+  filter:
+    drop-shadow(0 0 3px white)
+    drop-shadow(0 0 3px white)
+    drop-shadow(2px 6px 8px #8059b755);
+  pointer-events: none;
+  opacity: .95;
+  animation: stickerFloat 5s ease-in-out infinite;
+}
+
+.sticker-1 {
+  top: 8%;
+  left: 1%;
+  width: 130px;
+  transform: rotate(-12deg);
+}
+
+.sticker-2 {
+  top: 38%;
+  right: 1%;
+  width: 125px;
+  animation-delay: .7s;
+}
+
+.sticker-3 {
+  top: 72%;
+  left: 2%;
+  width: 120px;
+  animation-delay: 1.2s;
+}
+
+.sticker-4 {
+  top: 15%;
+  right: 8%;
+  width: 105px;
+  animation-delay: 1.8s;
+}
+
+.sticker-5 {
+  top: 56%;
+  left: 1%;
+  width: 110px;
+  animation-delay: 2.2s;
+}
+
+.sticker-6 {
+  top: 82%;
+  right: 4%;
+  width: 130px;
+  animation-delay: 1.5s;
+}
+
+.sticker-7 {
+  top: 92%;
+  left: 45%;
+  width: 110px;
+  animation-delay: 2.5s;
+}
+
+@keyframes stickerFloat {
+  0%,100% { translate: 0 0; }
+  50% { translate: 0 -10px; }
+}
+
+@media(max-width:600px) {
+  .sticker {
+    width: 75px;
+    opacity: .8;
+  }
+
+  .sticker-1 { left: -8px; }
+  .sticker-2 { right: -8px; }
+  .sticker-3 { left: -8px; }
+  .sticker-4 { right: 0; }
+  .sticker-5 { left: -8px; }
+  .sticker-6 { right: -8px; }
+  .sticker-7 { display: none; }
+}
+
+/* SECTIONS */
+
+.section {
+  padding: 85px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.section h2 {
+  font-size: clamp(27px,6vw,42px);
+  color: #a65aab;
+  margin-bottom: 25px;
+}
+
+.invitation {
+  background:
+    radial-gradient(circle at 5% 20%, #f9c6e2 0 3px, transparent 4px),
+    radial-gradient(circle at 90% 15%, #cdb5f5 0 4px, transparent 5px),
+    radial-gradient(circle at 15% 80%, #ffe58b 0 5px, transparent 6px),
+    radial-gradient(circle at 85% 85%, #f6a9cf 0 4px, transparent 5px),
+    linear-gradient(120deg, #fff5fa, #f5efff, #fff9e8);
+  background-size: 100px 100px, 130px 130px, 150px 150px, 110px 110px, auto;
+}
+
+.invitation-card {
+  max-width: 650px;
+  margin: auto;
+  background: #ffffffed;
+  padding: 35px 28px;
+  border-radius: 30px;
+  box-shadow: 0 12px 35px #a77bb326, 0 0 0 5px #ffffff70;
+  border: 3px solid #fff;
+}
+
+.invitation-card p {
+  font-size: 16px;
+  line-height: 2.1;
+  margin-bottom: 12px;
+}
+
+.highlight {
+  color: #d45c9c;
+  font-weight: 900;
+}
+
+/* MIDNIGHT RULE */
+
+.rule {
+  background:
+    radial-gradient(circle at 15% 20%, #ffffffa0 0 4px, transparent 5px),
+    radial-gradient(circle at 85% 70%, #ffffffa0 0 5px, transparent 6px),
+    linear-gradient(135deg, #fff0b8, #ffe0e9 55%, #e8d9ff);
+}
+
+.rule-card {
+  max-width: 600px;
+  margin: auto;
+  background: #ffffffed;
+  border-radius: 30px;
+  padding: 35px 25px;
+  box-shadow: 0 12px 35px #a77bb326, 0 0 0 5px #ffffff70;
+  line-height: 2;
+  border: 2px solid white;
+}
+
+.rule-card h3 {
+  color: #d66c9f;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.rule-card .big {
+  font-size: 25px;
+  font-weight: 900;
+  color: #8e61b9;
+  margin: 20px 0;
+}
+
+/* DETAILS */
+
+.details {
+  background:
+    radial-gradient(circle at 10% 15%, #f9d5e9 0 5%, transparent 20%),
+    radial-gradient(circle at 90% 80%, #e4d7ff 0 6%, transparent 22%),
+    linear-gradient(135deg, #fff9ef, #fff0f7, #f4efff);
+}
+
+.detail-item {
+  max-width: 450px;
+  margin: 13px auto;
+  background: #ffffffed;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 25px #b99be933, 0 0 0 4px #ffffff80;
+  line-height: 1.9;
+  border: 2px solid white;
+  transition: .3s;
+}
+
+.detail-item:hover {
+  transform: translateY(-4px);
+}
+
+.detail-item strong {
+  color: #bd5798;
+}
+
+.map-button {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 12px 25px;
+  background: linear-gradient(135deg,#e5d5fa,#f8d5e8);
+  color: #8059b7;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 900;
+  transition: .25s;
+  box-shadow: 0 6px 16px #a66aa533;
+}
+
+.map-button:hover {
+  background: #f6a9cf;
+  transform: scale(1.05);
+}
+
+/* RSVP */
+
+.rsvp {
+  background:
+    radial-gradient(circle at 10% 15%, #fff9c9 0 5%, transparent 22%),
+    radial-gradient(circle at 90% 20%, #f6b9da 0 6%, transparent 22%),
+    radial-gradient(circle at 20% 90%, #cbb6f5 0 7%, transparent 25%),
+    radial-gradient(circle at 90% 90%, #ffe5a0 0 5%, transparent 20%),
+    linear-gradient(135deg, #fbd5eb, #e5d7ff, #fff0c2);
+}
+
+.rsvp-card {
+  max-width: 570px;
+  background: #ffffffed;
+  padding: 35px 23px;
+  border-radius: 30px;
+  margin: auto;
+  box-shadow: 0 12px 35px #9269a733, 0 0 0 5px #ffffff80;
+  border: 2px solid white;
+}
+
+.rsvp-card h3 {
+  font-size: 24px;
+  color: #a65aab;
+  margin-bottom: 25px;
+}
+
+.name-input {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #f2c4df;
+  border-radius: 15px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  font-family: inherit;
+  outline: none;
+}
+
+.name-input:focus {
+  border-color: #bd5798;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.rsvp-btn {
+  border: none;
+  padding: 16px 25px;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: 900;
+  transition: .25s;
+  box-shadow: 0 6px 16px #a66aa533;
+}
+
+.rsvp-btn:hover {
+  transform: scale(1.06) translateY(-3px);
+}
+
+.rsvp-btn:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.yes {
+  background: linear-gradient(135deg,#f5a9cf,#f8c4dd);
+  color: #713c66;
+}
+
+.no {
+  background: linear-gradient(135deg,#e3d5fa,#d4c2f2);
+  color: #64488b;
+}
+
+#response {
+  display: none;
+  margin-top: 25px;
+  padding: 20px;
+  background: linear-gradient(135deg,#fff0f7,#f2eaff);
+  border-radius: 20px;
+  line-height: 1.9;
+  animation: appear .5s ease;
+}
+
+#response h3 {
+  margin-bottom: 12px;
+}
+
+#response img {
+  width: 160px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 0 3px white);
+  margin-top: 15px;
+}
+
+/* FOOTER */
+
+.footer {
+  padding: 65px 20px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 15% 20%, #ffffff70 0 5%, transparent 20%),
+    radial-gradient(circle at 85% 80%, #ffffff70 0 5%, transparent 20%),
+    linear-gradient(135deg,#d9c6f5,#f4cce2,#ffe7a6);
+  color: #694b87;
+  line-height: 2;
+}
+
+.footer h2 {
+  font-size: 38px;
+}
+
+/* SPARKLES */
+
+.section::after {
+  content: "✦";
+  position: absolute;
+  top: 28px;
+  right: 7%;
+  color: #dba4d2;
+  font-size: 30px;
+  opacity: .65;
+  animation: sparkle 3s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.section:nth-of-type(even)::after {
+  content: "✧";
+  left: 7%;
+  right: auto;
+  color: #b99be9;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    transform: rotate(0deg) scale(.8);
+    opacity: .4;
+  }
+  50% {
+    transform: rotate(25deg) scale(1.3);
+    opacity: 1;
+  }
+}
+
+/* SCROLL REVEAL */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(45px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* MOBILE */
+
+@media(max-width:500px) {
+  .invitation-card {
+    padding: 28px 19px;
+  }
+
+  .section {
+    padding: 65px 16px;
+  }
+
+  .rsvp-card {
+    padding: 28px 18px;
+  }
+
+  .rsvp-btn {
+    padding: 14px 20px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SEVEN PHOTO STICKERS -->
+
+<img class="sticker sticker-1" src="photos/sophie1.png" alt="">
+<img class="sticker sticker-2" src="photos/sophie2.png" alt="">
+<img class="sticker sticker-3" src="photos/sophie3.png" alt="">
+<img class="sticker sticker-4" src="photos/sophie4.png" alt="">
+<img class="sticker sticker-5" src="photos/sophie5.png" alt="">
+<img class="sticker sticker-6" src="photos/sophie6.png" alt="">
+<img class="sticker sticker-7" src="photos/sophie7.png" alt="">
+
+<!-- HERO -->
+
+<header class="hero">
+
+  <span class="float f1">🎀</span>
+  <span class="float f2">✨</span>
+  <span class="float f3">💗</span>
+  <span class="float f4">🌸</span>
+
+  <div class="hero-content">
+
+    <div class="eyebrow">მოემზადე განსაკუთრებული დღისთვის!</div>
+
+    <h1>სოფი 20 წლის ხდება!</h1>
+    <h2>🎂 20! 🎂</h2>
+
+    <p>ეს პატარა გოგო უკვე გაიზარდა...</p>
+
+    <img class="main-photo"
+      src="photos/sophie1.png"
+      alt="პატარა სოფი">
+
+    <p>და ახლა თავისი განსაკუთრებული დღის აღსანიშნავად გეპატიჟება! 💕</p>
+
+    <a href="#invitation" class="scroll-button">
+      გახსენი მოსაწვევი ↓
+    </a>
+
+  </div>
+</header>
+
+<!-- INVITATION -->
+
+<section class="section invitation reveal" id="invitation">
+
+  <h2>ჩემო ძვირფასო სტუმარო! 💌</h2>
+
+  <div class="invitation-card">
+
+    <p>
+      ცხოვრებაში არის დღეები, რომელთა განსაკუთრებულობაც
+      იმ ადამიანებით განისაზღვრება, ვინც მათ ჩვენთან ერთად იზიარებს.
+    </p>
+
+    <p>
+      წელს ჩემს ცხოვრებაში ახალი ათწლეული იწყება —
+      <span class="highlight">20 წლის ვხდები!</span>
+    </p>
+
+    <p>
+      ძალიან მინდა, ეს დღე ჩემთვის ყველაზე განსაკუთრებული
+      და დაუვიწყარი იყოს, ამისთვის კი ყველაზე მნიშვნელოვანი
+      ადამიანები მჭირდებით.
+    </p>
+
+    <p>
+      მინდა, ერთად გავიცინოთ, ვიცეკვოთ, ვიმღეროთ,
+      ბევრი მოგონება შევქმნათ და ეს საღამო დიდხანს გვახსოვდეს.
+    </p>
+
+    <p class="highlight">
+      ამიტომ მთელი გულით გეპატიჟები ჩემს დაბადების დღეზე! 💗
+    </p>
+
+  </div>
+</section>
+
+<!-- MIDNIGHT RULE -->
+
+<section class="section rule reveal">
+
+  <div class="rule-card">
+
+    <h3>⚠️ გარდაუვალი პირობა! ⚠️</h3>
+
+    <p>ამ საღამოს ერთი პატარა, მაგრამ ძალიან მნიშვნელოვანი თხოვნა მაქვს...</p>
+
+    <div class="big">12 საათამდე არსად წახვიდე! 🥂</div>
+
+    <p>
+      მინდა, 31 დეკემბერს ერთად შევხვდეთ
+      და ეს საღამო ორმაგად განსაკუთრებულად ვაქციოთ!
+    </p>
+
+    <p style="margin-top:20px;font-weight:900;color:#bd5798;">
+      ასე რომ, წასვლაზე არც იფიქრო! 😂❤️
+    </p>
+
+  </div>
+</section>
+
+<!-- DETAILS -->
+
+<section class="section details reveal">
+
+  <h2>სად და როდის? 📍</h2>
+
+  <<div class="detail-item">
+  📅 <strong>თარიღი</strong><br>
+  30 დეკემბერი
+</div>
+
+<div class="detail-item">
+  🕖 <strong> საათი </strong><br>
+  19:00 საათი
+</div>
+
+  <div class="detail-item">
+    📍 <strong>მისამართი</strong><br>
+    მუხიანი, I მიკრო, 13 კორპუსი,<br>
+    VII სადარბაზო, V სართული,<br>
+    ბინა 127.
+
+    <br><br>
+
+    <a href="https://maps.app.goo.gl/iUiENTTLge8oSxoA6"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="map-button">
+       📍 რუკაზე ნახვა
+    </a>
+  </div>
+
+</section>
+
+<!-- RSVP -->
+
+<section class="section rsvp reveal">
+
+  <div class="rsvp-card">
+
+    <h3>აბა, მოხვალ ჩემს დაბადების დღეზე? 🥹</h3>
+
+    <p style="line-height:2;margin-bottom:25px;">
+      შენი პასუხი ჩემთვის მნიშვნელოვანია! 💗
+    </p>
+
+    <input
+      type="text"
+      id="guestName"
+      class="name-input"
+      placeholder="შენი სახელი და გვარი..."
+      autocomplete="name"
+    >
+
+    <div class="buttons">
+
+      <button
+        type="button"
+        class="rsvp-btn yes"
+        onclick="sendAnswer('მოვალ')">
+        მოვალ! 💗
+      </button>
+
+      <button
+        type="button"
+        class="rsvp-btn no"
+        onclick="sendAnswer('ვერ მოვალ')">
+        ვერ მოვალ 🙈
+      </button>
+
+    </div>
+
+    <div id="response"></div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer reveal">
+
+  <h2>გელოდები! 💕</h2>
+
+  <p>
+    მოდი, ერთად შევქმნათ კიდევ ერთი
+    დაუვიწყარი მოგონება!
+  </p>
+
+  <p style="font-size:28px;margin-top:20px;">
+    🎀 🎂 🎉 💗 ✨
+  </p>
+
+  <p style="margin-top:20px;font-weight:900;">
+    სიყვარულით, სოფი ❤️
+  </p>
+
+</footer>
+
+<script>
+
+/* SCROLL REVEAL */
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(section => {
+  observer.observe(section);
+});
+
+/* RSVP - GOOGLE SHEETS */
+
+async function sendAnswer(answer) {
+
+  const name = document.getElementById("guestName").value.trim();
+  const response = document.getElementById("response");
+  const buttons = document.querySelectorAll(".rsvp-btn");
+
+  if (!name) {
+    response.style.display = "block";
+    response.innerHTML = "ჯერ შენი სახელი მითხარი! 💗";
+    return;
+  }
+
+  buttons.forEach(button => button.disabled = true);
+
+  response.style.display = "block";
+  response.innerHTML = "პასუხი იგზავნება... 💌";
+
+  const scriptURL = "https://script.google.com/macros/s/AKfycbwsO1GpBjrij8j-iBaOZMVGefb_p0HMF5QkhukwJeLtryoUFP9rXNIfjc8AAPn8uppQrA/exec";
+
+  const data = new URLSearchParams();
+
+  data.append("name", name);
+  data.append("answer", answer);
+
+  try {
+
+    await fetch(scriptURL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: {
+        "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"
+      },
+      body: data
+    });
+
+    if (answer === "მოვალ") {
+
+      response.innerHTML = `
+        <h3>არ მოხვალ და შენი აჯობებს! 😂❤️</h3>
+        <p>ვიცოდი, რომ უარს ვერ მეტყოდი!</p>
+        <img src="photos/sophie1.png" alt="პატარა სოფი">
+        <p>30 დეკემბერს გელოდები! 🎂</p>
+        <p>მადლობა პასუხისთვის! 💌</p>
+      `;
+
+      confetti();
+
+    } else {
+
+      response.innerHTML = `
+        <h3>არც იფიქრო, უბრალოდ ფორმალურად გკითხე! 😂💗</h3>
+        <p>30 დეკემბერს გელოდები! 🎂</p>
+        <p>მადლობა პასუხისთვის! 💌</p>
+      `;
+
+    }
+
+  } catch (error) {
+
+    response.innerHTML =
+      "პასუხის გაგზავნა ვერ მოხერხდა. სცადე თავიდან! 💗";
+
+    buttons.forEach(button => button.disabled = false);
+
+  }
+
+}
+
+/* CONFETTI */
+
+function confetti() {
+
+  const emojis = ["🎉","💗","✨","🎀","🌸","⭐"];
+
+  for (let i = 0; i < 35; i++) {
+
+    const item = document.createElement("div");
+
+    item.innerText =
+      emojis[Math.floor(Math.random() * emojis.length)];
+
+    item.style.position = "fixed";
+    item.style.left = Math.random() * 100 + "vw";
+    item.style.top = "-40px";
+    item.style.fontSize = "24px";
+    item.style.zIndex = "9999";
+    item.style.pointerEvents = "none";
+
+    document.body.appendChild(item);
+
+    const duration = 2000 + Math.random() * 2000;
+
+    item.animate([
+      { transform: "translateY(0) rotate(0deg)", opacity: 1 },
+      { transform: "translateY(110vh) rotate(500deg)", opacity: 0 }
+    ], {
+      duration: duration,
+      easing: "ease-in"
+    });
+
+    setTimeout(() => item.remove(), duration);
+  }
+
+}
+
+</script>
+</script>
+
+<div style="position:fixed; width:1px; height:1px; overflow:hidden;">
+  <iframe
+    src="https://www.youtube.com/embed/xFrGuyw1V8s?autoplay=1&loop=1&playlist=xFrGuyw1V8s"
+    allow="autoplay; encrypted-media"
+    title="Birthday music">
+  </iframe>
+</div>
+
+</body>
+</html>
+
+</body>
+</html>
