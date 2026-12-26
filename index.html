@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fbd5eb">
 <title>სოფი 20 წლის ხდება! 🎀</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Noto+Sans+Georgian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -11,7 +12,7 @@
 <style>
 :root {
   --pink: #f6a9cf;
-  --pink-dark: #d95d9c;
+  --pink-dark: #bd5798;
   --purple: #b99be9;
   --purple-dark: #8059b7;
   --yellow: #ffe58b;
@@ -28,14 +29,13 @@ html {
   scroll-behavior: smooth;
 }
 
-
 body {
   font-family: 'Nunito', 'Noto Sans Georgian', sans-serif;
   background:
     radial-gradient(circle at 10% 15%, #ffe0ef 0, transparent 25%),
     radial-gradient(circle at 90% 35%, #e5d8ff 0, transparent 28%),
     radial-gradient(circle at 15% 80%, #fff0b8 0, transparent 25%),
-    #fff9ef;
+    var(--cream);
   color: #634b70;
   overflow-x: hidden;
 }
@@ -49,6 +49,7 @@ button {
 
 .hero {
   min-height: 100vh;
+  min-height: 100svh;
   background:
     radial-gradient(circle at 15% 20%, #ffffffa8 0 5%, transparent 18%),
     radial-gradient(circle at 85% 25%, #fff8b8 0 3%, transparent 17%),
@@ -66,6 +67,7 @@ button {
 .hero-content {
   text-align: center;
   max-width: 650px;
+  width: 100%;
   position: relative;
   z-index: 3;
 }
@@ -82,7 +84,7 @@ button {
 }
 
 .hero h1 {
-  font-size: clamp(38px,9vw,75px);
+  font-size: clamp(38px, 9vw, 75px);
   font-weight: 900;
   color: #bd5798;
   line-height: 1.3;
@@ -90,7 +92,7 @@ button {
 }
 
 .hero h2 {
-  font-size: clamp(30px,7vw,55px);
+  font-size: clamp(30px, 7vw, 55px);
   color: #8561b7;
   margin: 8px 0 18px;
 }
@@ -114,7 +116,7 @@ button {
 
 .scroll-button {
   display: inline-block;
-  background: linear-gradient(135deg,#bd5798,#9869c9);
+  background: linear-gradient(135deg, #bd5798, #9869c9);
   color: white;
   text-decoration: none;
   padding: 15px 32px;
@@ -145,7 +147,7 @@ button {
 .f4 { bottom: 12%; right: 10%; animation-delay: .5s; }
 
 @keyframes float {
-  0%,100% { transform: translateY(0) rotate(0); }
+  0%, 100% { transform: translateY(0) rotate(0); }
   50% { transform: translateY(-20px) rotate(12deg); }
 }
 
@@ -216,23 +218,8 @@ button {
 }
 
 @keyframes stickerFloat {
-  0%,100% { translate: 0 0; }
+  0%, 100% { translate: 0 0; }
   50% { translate: 0 -10px; }
-}
-
-@media(max-width:600px) {
-  .sticker {
-    width: 75px;
-    opacity: .8;
-  }
-
-  .sticker-1 { left: -8px; }
-  .sticker-2 { right: -8px; }
-  .sticker-3 { left: -8px; }
-  .sticker-4 { right: 0; }
-  .sticker-5 { left: -8px; }
-  .sticker-6 { right: -8px; }
-  .sticker-7 { display: none; }
 }
 
 /* SECTIONS */
@@ -245,7 +232,7 @@ button {
 }
 
 .section h2 {
-  font-size: clamp(27px,6vw,42px);
+  font-size: clamp(27px, 6vw, 42px);
   color: #a65aab;
   margin-bottom: 25px;
 }
@@ -267,7 +254,7 @@ button {
   padding: 35px 28px;
   border-radius: 30px;
   box-shadow: 0 12px 35px #a77bb326, 0 0 0 5px #ffffff70;
-  border: 3px solid #fff;
+  border: 3px solid white;
 }
 
 .invitation-card p {
@@ -347,7 +334,7 @@ button {
   display: inline-block;
   margin-top: 8px;
   padding: 12px 25px;
-  background: linear-gradient(135deg,#e5d5fa,#f8d5e8);
+  background: linear-gradient(135deg, #e5d5fa, #f8d5e8);
   color: #8059b7;
   text-decoration: none;
   border-radius: 30px;
@@ -374,6 +361,7 @@ button {
 
 .rsvp-card {
   max-width: 570px;
+  width: 100%;
   background: #ffffffed;
   padding: 35px 23px;
   border-radius: 30px;
@@ -430,12 +418,12 @@ button {
 }
 
 .yes {
-  background: linear-gradient(135deg,#f5a9cf,#f8c4dd);
+  background: linear-gradient(135deg, #f5a9cf, #f8c4dd);
   color: #713c66;
 }
 
 .no {
-  background: linear-gradient(135deg,#e3d5fa,#d4c2f2);
+  background: linear-gradient(135deg, #e3d5fa, #d4c2f2);
   color: #64488b;
 }
 
@@ -443,7 +431,7 @@ button {
   display: none;
   margin-top: 25px;
   padding: 20px;
-  background: linear-gradient(135deg,#fff0f7,#f2eaff);
+  background: linear-gradient(135deg, #fff0f7, #f2eaff);
   border-radius: 20px;
   line-height: 1.9;
   animation: appear .5s ease;
@@ -469,7 +457,7 @@ button {
   background:
     radial-gradient(circle at 15% 20%, #ffffff70 0 5%, transparent 20%),
     radial-gradient(circle at 85% 80%, #ffffff70 0 5%, transparent 20%),
-    linear-gradient(135deg,#d9c6f5,#f4cce2,#ffe7a6);
+    linear-gradient(135deg, #d9c6f5, #f4cce2, #ffe7a6);
   color: #694b87;
   line-height: 2;
 }
@@ -530,13 +518,56 @@ button {
 
 /* MOBILE */
 
-@media(max-width:500px) {
+@media(max-width:600px) {
+  .hero {
+    padding: 65px 18px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .eyebrow {
+    font-size: 13px;
+    padding: 9px 15px;
+  }
+
+  .main-photo {
+    width: min(260px, 75vw);
+    height: 310px;
+  }
+
+  .sticker {
+    width: 68px;
+    opacity: .75;
+  }
+
+  .sticker-1 { left: -8px; }
+  .sticker-2 { right: -8px; }
+  .sticker-3 { left: -8px; }
+  .sticker-4 { right: 0; }
+  .sticker-5 { left: -8px; }
+  .sticker-6 { right: -8px; }
+  .sticker-7 { display: none; }
+
+  .section {
+    padding: 65px 16px;
+  }
+
   .invitation-card {
     padding: 28px 19px;
   }
 
-  .section {
-    padding: 65px 16px;
+  .invitation-card p {
+    font-size: 15px;
+  }
+
+  .rule-card {
+    padding: 28px 18px;
+  }
+
+  .rule-card .big {
+    font-size: 21px;
   }
 
   .rsvp-card {
@@ -545,6 +576,10 @@ button {
 
   .rsvp-btn {
     padding: 14px 20px;
+  }
+
+  .footer h2 {
+    font-size: 32px;
   }
 }
 
@@ -562,13 +597,13 @@ button {
 
 <!-- SEVEN PHOTO STICKERS -->
 
-<img class="sticker sticker-1" src="photos/sophie1.png" alt="">
-<img class="sticker sticker-2" src="photos/sophie2.png" alt="">
-<img class="sticker sticker-3" src="photos/sophie3.png" alt="">
-<img class="sticker sticker-4" src="photos/sophie4.png" alt="">
-<img class="sticker sticker-5" src="photos/sophie5.png" alt="">
-<img class="sticker sticker-6" src="photos/sophie6.png" alt="">
-<img class="sticker sticker-7" src="photos/sophie7.png" alt="">
+<img class="sticker sticker-1" src="sophie1.png" alt="">
+<img class="sticker sticker-2" src="sophie2.png" alt="">
+<img class="sticker sticker-3" src="sophie3.png" alt="">
+<img class="sticker sticker-4" src="sophie4.png" alt="">
+<img class="sticker sticker-5" src="sophie5.png" alt="">
+<img class="sticker sticker-6" src="sophie6.png" alt="">
+<img class="sticker sticker-7" src="sophie7.png" alt="">
 
 <!-- HERO -->
 
@@ -585,12 +620,11 @@ button {
 
     <h1>სოფი 20 წლის ხდება!</h1>
     <h2>🎂 20! 🎂</h2>
-
     <p>ეს პატარა გოგო უკვე გაიზარდა...</p>
 
     <img class="main-photo"
-      src="photos/sophie1.png"
-      alt="პატარა სოფი">
+         src="sophie1.png"
+         alt="პატარა სოფი">
 
     <p>და ახლა თავისი განსაკუთრებული დღის აღსანიშნავად გეპატიჟება! 💕</p>
 
@@ -667,15 +701,15 @@ button {
 
   <h2>სად და როდის? 📍</h2>
 
-  <<div class="detail-item">
-  📅 <strong>თარიღი</strong><br>
-  30 დეკემბერი
-</div>
+  <div class="detail-item">
+    📅 <strong>თარიღი</strong><br>
+    30 დეკემბერი
+  </div>
 
-<div class="detail-item">
-  🕖 <strong> საათი </strong><br>
-  19:00 საათი
-</div>
+  <div class="detail-item">
+    🕖 <strong>საათი</strong><br>
+    19:00 საათი
+  </div>
 
   <div class="detail-item">
     📍 <strong>მისამართი</strong><br>
@@ -733,7 +767,7 @@ button {
 
     </div>
 
-    <div id="response"></div>
+    <div id="response" aria-live="polite"></div>
 
   </div>
 
@@ -772,7 +806,7 @@ const observer = new IntersectionObserver((entries) => {
     }
   });
 }, {
-  threshold: 0.12
+  threshold: 0.08
 });
 
 document.querySelectorAll(".reveal").forEach(section => {
@@ -782,7 +816,6 @@ document.querySelectorAll(".reveal").forEach(section => {
 /* RSVP - GOOGLE SHEETS */
 
 async function sendAnswer(answer) {
-
   const name = document.getElementById("guestName").value.trim();
   const response = document.getElementById("response");
   const buttons = document.querySelectorAll(".rsvp-btn");
@@ -801,12 +834,10 @@ async function sendAnswer(answer) {
   const scriptURL = "https://script.google.com/macros/s/AKfycbwsO1GpBjrij8j-iBaOZMVGefb_p0HMF5QkhukwJeLtryoUFP9rXNIfjc8AAPn8uppQrA/exec";
 
   const data = new URLSearchParams();
-
   data.append("name", name);
   data.append("answer", answer);
 
   try {
-
     await fetch(scriptURL, {
       method: "POST",
       mode: "no-cors",
@@ -817,11 +848,10 @@ async function sendAnswer(answer) {
     });
 
     if (answer === "მოვალ") {
-
       response.innerHTML = `
         <h3>არ მოხვალ და შენი აჯობებს! 😂❤️</h3>
         <p>ვიცოდი, რომ უარს ვერ მეტყოდი!</p>
-        <img src="photos/sophie1.png" alt="პატარა სოფი">
+        <img src="sophie1.png" alt="პატარა სოფი">
         <p>30 დეკემბერს გელოდები! 🎂</p>
         <p>მადლობა პასუხისთვის! 💌</p>
       `;
@@ -829,34 +859,27 @@ async function sendAnswer(answer) {
       confetti();
 
     } else {
-
       response.innerHTML = `
         <h3>არც იფიქრო, უბრალოდ ფორმალურად გკითხე! 😂💗</h3>
         <p>30 დეკემბერს გელოდები! 🎂</p>
         <p>მადლობა პასუხისთვის! 💌</p>
       `;
-
     }
 
   } catch (error) {
-
     response.innerHTML =
       "პასუხის გაგზავნა ვერ მოხერხდა. სცადე თავიდან! 💗";
 
     buttons.forEach(button => button.disabled = false);
-
   }
-
 }
 
 /* CONFETTI */
 
 function confetti() {
-
-  const emojis = ["🎉","💗","✨","🎀","🌸","⭐"];
+  const emojis = ["🎉", "💗", "✨", "🎀", "🌸", "⭐"];
 
   for (let i = 0; i < 35; i++) {
-
     const item = document.createElement("div");
 
     item.innerText =
@@ -883,22 +906,9 @@ function confetti() {
 
     setTimeout(() => item.remove(), duration);
   }
-
 }
 
 </script>
-</script>
-
-<div style="position:fixed; width:1px; height:1px; overflow:hidden;">
-  <iframe
-    src="https://www.youtube.com/embed/xFrGuyw1V8s?autoplay=1&loop=1&playlist=xFrGuyw1V8s"
-    allow="autoplay; encrypted-media"
-    title="Birthday music">
-  </iframe>
-</div>
-
-</body>
-</html>
 
 </body>
 </html>
